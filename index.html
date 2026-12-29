@@ -342,4 +342,5 @@ if(m){const d=m.closest('.du');d.querySelectorAll('[data-m]').forEach(x=>x.setAt
 dlg.addEventListener('close',()=>document.documentElement.style.overflow='');
 const io=new IntersectionObserver(v=>v.forEach(x=>{if(x.isIntersecting){let past=true;document.querySelectorAll('#nav a').forEach(a=>{const on=a.hash=='#'+x.target.id;if(on)past=false;a.classList.toggle('ps',past);a.classList.toggle('on',on);if(on)a.parentElement.scrollTo({left:a.offsetLeft-a.parentElement.offsetLeft-60})})}}),{rootMargin:'-20% 0px -75%'});document.querySelectorAll('#main section').forEach(s=>io.observe(s));
 trainInit();
-}</script></body></html>
+}</script><script data-goatcounter="https://stasreva.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
